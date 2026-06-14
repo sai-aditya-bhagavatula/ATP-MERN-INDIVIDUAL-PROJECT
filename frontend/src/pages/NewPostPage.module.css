@@ -1,0 +1,97 @@
+.container {
+    max-width: 900px;
+  
+    margin: 40px auto;
+  
+    padding: 0 20px;
+  }
+  
+  .card {
+    background: white;
+  
+    border-radius: 16px;
+  
+    padding: 30px;
+  
+    box-shadow:
+      0 8px 25px rgba(0,0,0,0.08);
+  
+    display: flex;
+    flex-direction: column;
+  
+    gap: 16px;
+  }
+  
+  .card h1 {
+    color: #111827;
+  }
+  
+  .subtitle {
+    color: #6b7280;
+  }
+  
+  .card label {
+    font-weight: 600;
+  }
+  
+  .card input,
+  .card select,
+  .card textarea {
+    width: 100%;
+  
+    padding: 12px;
+  
+    border: 1px solid #d1d5db;
+  
+    border-radius: 10px;
+  
+    font-size: 15px;
+  }
+  
+  .card textarea {
+    resize: vertical;
+  }
+  
+  .card input:focus,
+  .card select:focus,
+  .card textarea:focus {
+    outline: none;
+  
+    border-color: #4f46e5;
+  }
+  
+  .card button {
+    background: #4f46e5;
+  
+    color: white;
+  
+    border: none;
+  
+    padding: 14px;
+  
+    border-radius: 10px;
+  
+    font-size: 16px;
+  
+    font-weight: 600;
+  }
+  
+  .card button:hover {
+    background: #4338ca;
+  }
+  
+  .card button:disabled {
+    opacity: 0.7;
+  }
+  
+  .error {
+    background: #fee2e2;
+  
+    color: #b91c1c;
+  
+    padding: 12px;
+  
+    border-radius: 10px;
+  }
+
+  

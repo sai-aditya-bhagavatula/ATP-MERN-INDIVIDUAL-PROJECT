@@ -1,0 +1,20 @@
+.voteBtn {
+    border: none;
+  
+    background: #fef2f2;
+  
+    color: #dc2626;
+  
+    padding: 10px 14px;
+  
+    border-radius: 8px;
+  
+    font-weight: 600;
+  
+    transition: 0.2s;
+  }
+  
+  .voteBtn:hover {
+    background: #fee2e2;
+  }
+  

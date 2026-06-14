@@ -1,0 +1,63 @@
+.container {
+    max-width: 1400px;
+  
+    margin: 30px auto;
+  
+    padding: 0 20px;
+  
+    display: grid;
+  
+    grid-template-columns:
+      2fr
+      380px;
+  
+    gap: 25px;
+  }
+  
+  .feed {
+    display: flex;
+    flex-direction: column;
+  
+    gap: 20px;
+  }
+  
+  .sidebar {
+    position: sticky;
+  
+    top: 90px;
+  
+    height: fit-content;
+  }
+  
+  .filterBar {
+    background: white;
+  
+    padding: 15px;
+  
+    border-radius: 12px;
+  
+    box-shadow:
+      0 5px 15px rgba(0,0,0,0.06);
+  }
+  
+  .filterBar select {
+    width: 100%;
+  
+    padding: 10px;
+  
+    border-radius: 8px;
+  
+    border: 1px solid #ddd;
+  }
+  
+  @media (max-width: 900px) {
+    .container {
+      grid-template-columns: 1fr;
+    }
+  
+    .sidebar {
+      order: -1;
+    }
+  }
+
+  

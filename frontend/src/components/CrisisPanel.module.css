@@ -1,0 +1,59 @@
+.panel {
+    background: white;
+  
+    border-radius: 14px;
+  
+    padding: 20px;
+  
+    box-shadow:
+      0 5px 15px rgba(0,0,0,0.06);
+  
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .panel h3 {
+    color: #dc2626;
+  }
+  
+  .panel p {
+    color: #555;
+    line-height: 1.5;
+  }
+  
+  .resource {
+    background: #f9fafb;
+  
+    border-radius: 10px;
+  
+    padding: 12px;
+  
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .resource strong {
+    color: #111827;
+  }
+  
+  .resource span {
+    color: #4b5563;
+    font-size: 14px;
+  }
+  
+  .note {
+    text-align: center;
+  
+    padding: 12px;
+  
+    border-radius: 10px;
+  
+    background: #ecfdf5;
+  
+    color: #047857;
+  
+    font-weight: 600;
+  }
+  
